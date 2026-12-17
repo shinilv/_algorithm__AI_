@@ -11,8 +11,6 @@ https://codeforces.com/problemset/problem/2241/C
 
 输出 s 的最小长度。
 
-
-
 */ls
 
 
