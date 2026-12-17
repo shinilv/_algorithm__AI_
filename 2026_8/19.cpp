@@ -34,16 +34,9 @@ void solve() {
         if (abs(cnt[0] - cnt[1]) <= 1) {
             return cnt[0] + cnt[1];
         }
-        if (cur != c - '0') {
-            cnt[c - '0'] += 1;
-            if (abs(cnt[0] - cnt[1]) <= 1) {
-                return cnt[0] + cnt[1];
-            }
-        } else {
-            cnt[cur ^ 1] += 1;
-            if (abs(cnt[0] - cnt[1]) <= 1) {
-                return cnt[0] + cnt[1];
-            }
+        cnt[cur ^ 1] += 1;
+        if (abs(cnt[0] - cnt[1]) <= 1) {
+            return cnt[0] + cnt[1];
         }
         return n + 1;
     };

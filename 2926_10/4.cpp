@@ -1,3 +1,4 @@
+/*
 https://codeforces.com/problemset/problem/2200/D
 
 输入 T(≤2e4) 表示 T 组数据。所有数据的 n 之和 ≤2e5。
@@ -9,7 +10,7 @@ https://codeforces.com/problemset/problem/2200/D
 2. 将某个传送门右侧紧邻的元素移除，并将其插入到另一个传送门左侧紧邻处。
 
 输出你能得到的字典序最小的 a。
-
+*/
 
 #include <bits/stdc++.h>
 
@@ -68,4 +69,3 @@ int main() {
     }
     return 0;
 }
-
